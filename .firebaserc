@@ -1,0 +1,10 @@
+{
+  "projects": { "default": "ironboard-872e9" },
+  "targets": {
+    "ironboard-872e9": {
+      "hosting": {
+        "app": ["ironboard-app"]
+      }
+    }
+  }
+}

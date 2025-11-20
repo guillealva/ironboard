@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "ironboard-app",
     "source": ".",
     "ignore": [
       "firebase.json",
