@@ -1,0 +1,2258 @@
+[
+{
+  "url": "https://broheim.net/downloads/warbands/official/Averland%20Mercenaries.pdf",
+  "warbandName": "Averlanders",
+  "race": "Human",
+  "startingGold": 500,
+  "specialRules": [
+    "Expert Marksmen: Averlanders are renowned for their shooting skills, allowing them to excel in ranged combat."
+  ],
+  "heroes": [
+    {
+      "title": "Captain",
+      "cost": 60,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 4,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Mercenary Equipment"],
+      "skills": [],
+      "specialRules": ["Leader: Models within 6\" may use the Captain's Leadership."]
+    },
+    {
+      "title": "Champion",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Mercenary Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Youngblood",
+      "cost": 15,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 2,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 6
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Mercenary Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Marksmen",
+      "cost": 25,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 4,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Mercenary Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Swordsmen",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Mercenary Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "equipmentLists": {
+    "Mercenary Hand-to-hand Combat": ["Dagger (1st free/2 gc)", "Club (3 gc)", "Sword (10 gc)", "Axe (5 gc)", "Spear (10 gc)", "Halberd (10 gc)", "Double-handed weapon (15 gc)"],
+    "Mercenary Missile": ["Bow (10 gc)", "Crossbow (25 gc)", "Handgun (35 gc)"],
+    "Mercenary Armour": ["Shield (5 gc)", "Buckler (5 gc)", "Helmet (10 gc)", "Light armour (20 gc)", "Heavy armour (50 gc)"]
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://broheim.net/downloads/warbands/unofficial/Beastmen%2C%20Errata%27d.pdf",
+  "warbandName": "Beastmen Raiders",
+  "race": "Beastmen",
+  "startingGold": 500,
+  "specialRules": [
+    "Fear: Beastmen cause fear in their enemies.",
+    "Hatred (Humans): Beastmen harbor a deep hatred for humans.",
+    "Beastmen Ambush: Beastmen are adept at ambush tactics, allowing re-rolls in certain scenarios."
+  ],
+  "heroes": [
+    {
+      "title": "Beastman Chief",
+      "cost": 60,
+      "stats": {
+        "M": 5,
+        "WS": 4,
+        "BS": 3,
+        "S": 4,
+        "T": 4,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Beastman Equipment"],
+      "skills": [],
+      "specialRules": ["Leader: Models within 6\" may use the Chief's Leadership."]
+    },
+    {
+      "title": "Shaman",
+      "cost": 45,
+      "stats": {
+        "M": 5,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 4,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–1",
+      "equipment": ["Beastman Equipment"],
+      "skills": [],
+      "specialRules": ["Wizard: The Shaman can use Chaos rituals."]
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Gors",
+      "cost": 35,
+      "stats": {
+        "M": 5,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 4,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Beastman Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Ungors",
+      "cost": 25,
+      "stats": {
+        "M": 5,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 6
+      },
+      "maxAllowed": null,
+      "equipment": ["Beastman Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "equipmentLists": {
+    "Beastman Hand-to-hand Combat": ["Club (3 gc)", "Axe (5 gc)", "Spear (10 gc)", "Double-handed weapon (15 gc)"],
+    "Beastman Armour": ["Shield (5 gc)", "Light armour (20 gc)"]
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://mordheimer.net/docs/warbands/cult-of-the-possessed",
+  "warbandName": "Cult of the Possessed",
+  "race": "Chaos Human",
+  "startingGold": 500,
+  "specialRules": [
+    "Mutations: Mutants and Possessed may have mutations as described in the Mordheim rulebook.",
+    "Leader: Any models in the warband within 6\" of the Magister may use his Leadership instead of their own.",
+    "Wizard: The Magister is a wizard and may use Chaos rituals. He starts with one ritual chosen at random from the list."
+  ],
+  "heroes": [
+    {
+      "title": "Magister",
+      "cost": 70,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Cult Equipment"],
+      "skills": [],
+      "specialRules": ["Leader", "Wizard"]
+    },
+    {
+      "title": "Possessed",
+      "cost": 90,
+      "stats": {
+        "M": 5,
+        "WS": 4,
+        "BS": 0,
+        "S": 4,
+        "T": 4,
+        "W": 1,
+        "I": 4,
+        "A": 2,
+        "Ld": 7
+      },
+      "maxAllowed": "0 – 2",
+      "equipment": ["None"],
+      "skills": [],
+      "specialRules": ["Mutations"]
+    },
+    {
+      "title": "Mutants",
+      "cost": 50,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0 – 2",
+      "equipment": ["Cult Equipment"],
+      "skills": [],
+      "specialRules": ["Mutations"]
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Darksouls",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 0,
+        "S": 4,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 10
+      },
+      "maxAllowed": null,
+      "equipment": ["Cult Equipment"],
+      "skills": [],
+      "specialRules": ["Immune to Psychology"]
+    },
+    {
+      "title": "Brethren",
+      "cost": 25,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Cult Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Beastmen",
+      "cost": 35,
+      "stats": {
+        "M": 5,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 4,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0 – 5",
+      "equipment": ["Cult Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "equipmentLists": {
+    "Cult Equipment": [
+      "Dagger (1st free/2 gc)",
+      "Club (3 gc)",
+      "Axe (5 gc)",
+      "Sword (10 gc)",
+      "Spear (10 gc)",
+      "Bow (10 gc)",
+      "Crossbow (25 gc)",
+      "Shield (5 gc)",
+      "Helmet (10 gc)",
+      "Light Armour (20 gc)"
+    ]
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://mordheimer.net/docs/warbands/dwarf-treasure-hunters",
+  "warbandName": "Dwarf Treasure Hunters",
+  "race": "Dwarf",
+  "startingGold": 500,
+  "specialRules": [
+    "Hate Orcs and Goblins: All Dwarfs hate Orcs and Goblins.",
+    "Grudgebearers: Dwarfs hold an ancient grudge against Elves. A Dwarf warband may never include any kind of Elven Hired Sword or Dramatis Personae.",
+    "Incomparable Miners: When checking for wyrdstone at the end of a game, add +1 to the number of pieces found for a Dwarf warband."
+  ],
+  "heroes": [
+    {
+      "title": "Noble",
+      "cost": 80,
+      "stats": {
+        "M": 3,
+        "WS": 5,
+        "BS": 4,
+        "S": 4,
+        "T": 5,
+        "W": 1,
+        "I": 2,
+        "A": 1,
+        "Ld": 9
+      },
+      "maxAllowed": "1",
+      "equipment": ["Dwarf Equipment"],
+      "skills": [],
+      "specialRules": ["Leader"]
+    },
+    {
+      "title": "Engineer",
+      "cost": 50,
+      "stats": {
+        "M": 3,
+        "WS": 4,
+        "BS": 4,
+        "S": 3,
+        "T": 4,
+        "W": 1,
+        "I": 2,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "0 – 1",
+      "equipment": ["Dwarf Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Troll Slayers",
+      "cost": 50,
+      "stats": {
+        "M": 3,
+        "WS": 4,
+        "BS": 3,
+        "S": 4,
+        "T": 4,
+        "W": 1,
+        "I": 2,
+        "A": 1,
+        "Ld": 9
+      },
+      "maxAllowed": "0 – 2",
+      "equipment": ["Dwarf Equipment"],
+      "skills": [],
+      "specialRules": ["Immune to Psychology"]
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Clansmen",
+      "cost": 40,
+      "stats": {
+        "M": 3,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 4,
+        "W": 1,
+        "I": 2,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": null,
+      "equipment": ["Dwarf Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Thunderers",
+      "cost": 40,
+      "stats": {
+        "M": 3,
+        "WS": 3,
+        "BS": 4,
+        "S": 3,
+        "T": 4,
+        "W": 1,
+        "I": 2,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "0 – 5",
+      "equipment": ["Dwarf Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Beardlings",
+      "cost": 25,
+      "stats": {
+        "M": 3,
+        "WS": 3,
+        "BS": 2,
+        "S": 3,
+        "T": 4,
+        "W": 1,
+        "I": 2,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Dwarf Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "equipmentLists": {
+    "Dwarf Equipment": [
+      "Dagger (1st free/2 gc)",
+      "Mace (5 gc)",
+      "Hammer (5 gc)",
+      "Axe (5 gc)",
+      "Dwarf Axe (15 gc)",
+      "Spear (10 gc)",
+      "Halberd (10 gc)",
+      "Double-handed Weapon (15 gc)",
+      "Crossbow (25 gc)",
+      "Handgun (35 gc)",
+      "Pistol (15 gc)",
+      "Dueling Pistol (30 gc)",
+      "Shield (5 gc)",
+      "Helmet (10 gc)",
+      "Light Armour (20 gc)",
+      "Gromril Armour (75 gc)"
+    ]
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://broheim.net/downloads/warbands/official/Kislevites.pdf",
+  "warbandName": "Kislevites",
+  "race": "Human",
+  "startingGold": 500,
+  "specialRules": [
+    "Inheritance: When the warband is first created, the Druzhina Captain may purchase one item from the Kislevite Equipment list at half the normal cost. If it is lost, it must be replaced at 150% of the normal cost or the Captain suffers penalties.",
+    "Enemies of Chaos: Kislevites may never ally with warbands of Chaos origin.",
+    "Bear Handler: A Kislevite warband that includes a Bear Tamer may purchase a trained Bear as a Henchman (special rules apply)."
+  ],
+  "heroes": [
+    {
+      "title": "Druzhina Captain",
+      "cost": 60,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 4,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Kislevite Equipment"],
+      "skills": [],
+      "specialRules": ["Leader"]
+    },
+    {
+      "title": "Boyar",
+      "cost": 50,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Kislevite Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Bear Tamer",
+      "cost": 40,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 4,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–1",
+      "equipment": ["Kislevite Equipment"],
+      "skills": [],
+      "specialRules": ["Can purchase a trained Bear Henchman"]
+    },
+    {
+      "title": "Apprentice Shaman",
+      "cost": 40,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 2,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–1",
+      "equipment": ["Kislevite Equipment"],
+      "skills": [],
+      "specialRules": ["Wizard"]
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Cossacks",
+      "cost": 30,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Kislevite Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Youths",
+      "cost": 15,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 2,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 6
+      },
+      "maxAllowed": null,
+      "equipment": ["Kislevite Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Bear",
+      "cost": 150,
+      "stats": {
+        "M": 6,
+        "WS": 4,
+        "BS": 0,
+        "S": 5,
+        "T": 5,
+        "W": 3,
+        "I": 3,
+        "A": 2,
+        "Ld": 6
+      },
+      "maxAllowed": "0–1",
+      "equipment": [],
+      "skills": [],
+      "specialRules": [
+        "Large Target",
+        "Causes Fear",
+        "Animal: does not gain experience or climb ladders"
+      ]
+    }
+  ],
+  "equipmentLists": {
+    "Kislevite Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Sword (10 gc)",
+        "Axe (5 gc)",
+        "Mace (3 gc)",
+        "Spear (10 gc)",
+        "Double-handed weapon (15 gc)"
+      ],
+      "Missile": [
+        "Bow (10 gc)",
+        "Short Bow (5 gc)"
+      ],
+      "Armour": [
+        "Shield (5 gc)",
+        "Helmet (10 gc)",
+        "Light Armour (20 gc)"
+      ]
+    }
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://broheim.net/downloads/warbands/official/Carnival%20of%20Chaos.pdf",
+  "warbandName": "Carnival of Chaos",
+  "race": "Chaos Human/Demon",
+  "startingGold": 500,
+  "specialRules": [
+    "Plague Bearers: All members of the Carnival of Chaos (except Nurglings) are considered to be Plague Bearers. Any model wounded by a Plague Bearer in close combat must roll a D6 at the end of the close combat phase. On a roll of 6, the model contracts Nurgle's Rot.",
+    "Nurglings: Nurglings are small, mischievous daemons of Nurgle. They are treated as animals and do not gain Experience. They do not count towards the maximum number of warriors in the warband.",
+    "Hideous: The appearance of the Carnival is so repulsive that they cause fear."
+  ],
+  "heroes": [
+    {
+      "title": "Carnival Master",
+      "cost": 70,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Carnival Equipment"],
+      "skills": [],
+      "specialRules": [
+        "Leader: Models within 6\" may use the Master's Leadership.",
+        "Wizard: The Master uses the Nurgle Rituals list."
+      ]
+    },
+    {
+      "title": "Brutes",
+      "cost": 60,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 0,
+        "S": 4,
+        "T": 4,
+        "W": 1,
+        "I": 2,
+        "A": 2,
+        "Ld": 7
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Carnival Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Tainted Ones",
+      "cost": 25,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Carnival Equipment"],
+      "skills": [],
+      "specialRules": ["Mutations: Tainted Ones may start with up to 2 mutations."]
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Brethren",
+      "cost": 25,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Carnival Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Plague Bearers",
+      "cost": 50,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 0,
+        "S": 4,
+        "T": 4,
+        "W": 1,
+        "I": 2,
+        "A": 1,
+        "Ld": 10
+      },
+      "maxAllowed": "0–2",
+      "equipment": [],
+      "skills": [],
+      "specialRules": [
+        "Immune to Psychology",
+        "Immune to Poison",
+        "Causes Fear",
+        "Daemonic Aura (5+ save)",
+        "Does not gain experience"
+      ]
+    },
+    {
+      "title": "Nurglings",
+      "cost": 15,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 0,
+        "S": 2,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 10
+      },
+      "maxAllowed": "0–5",
+      "equipment": [],
+      "skills": [],
+      "specialRules": [
+        "Swarm",
+        "Does not gain experience",
+        "Do not count towards maximum warband size"
+      ]
+    }
+  ],
+  "equipmentLists": {
+    "Carnival Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Club (3 gc)",
+        "Mace (3 gc)",
+        "Sword (10 gc)",
+        "Axe (5 gc)",
+        "Flail (15 gc)",
+        "Double-handed weapon (15 gc)"
+      ],
+      "Missile": [
+        "Bow (10 gc)",
+        "Crossbow (25 gc)"
+      ],
+      "Armour": [
+        "Shield (5 gc)",
+        "Helmet (10 gc)",
+        "Light Armour (20 gc)"
+      ]
+    }
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://mordheimer.net/docs/warbands/marienburg",
+  "warbandName": "Marienburgers",
+  "race": "Human",
+  "startingGold": 600,
+  "specialRules": [
+    "Wealthy: The Marienburgers start the game with 600 gold crowns instead of the usual 500.",
+    "Natural Traders: Marienburg warbands receive +1 bonus when looking for rare items in the post-battle sequence.",
+    "Hired Swords: May hire any Hired Swords available to Human warbands, unless otherwise restricted."
+  ],
+  "heroes": [
+    {
+      "title": "Captain",
+      "cost": 60,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 4,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Mercenary Equipment"],
+      "skills": [],
+      "specialRules": ["Leader: Models within 6\" may use the Captain's Leadership."]
+    },
+    {
+      "title": "Youngblood",
+      "cost": 15,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 2,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 6
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Mercenary Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Champion",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Mercenary Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Marienburg Mercenary",
+      "cost": 25,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Mercenary Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Marksman",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 4,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Mercenary Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Swordsman",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Mercenary Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "equipmentLists": {
+    "Mercenary Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Club (3 gc)",
+        "Axe (5 gc)",
+        "Sword (10 gc)",
+        "Spear (10 gc)",
+        "Double-handed weapon (15 gc)"
+      ],
+      "Missile": [
+        "Bow (10 gc)",
+        "Crossbow (25 gc)",
+        "Handgun (35 gc)"
+      ],
+      "Armour": [
+        "Shield (5 gc)",
+        "Buckler (5 gc)",
+        "Helmet (10 gc)",
+        "Light armour (20 gc)"
+      ]
+    }
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://mordheimer.net/docs/warbands/middenheim",
+  "warbandName": "Middenheimers",
+  "race": "Human",
+  "startingGold": 500,
+  "specialRules": [
+    "Strength of the White Wolf: All Heroes in a Middenheim warband start with +1 Strength.",
+    "Hardy Warriors: Middenheimers are known for their physical toughness and straightforward fighting style.",
+    "May hire any Hired Swords allowed to Human warbands unless restricted otherwise."
+  ],
+  "heroes": [
+    {
+      "title": "Captain",
+      "cost": 60,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 4,
+        "S": 4,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Middenheim Equipment"],
+      "skills": [],
+      "specialRules": ["Leader: Any friendly models within 6\" may use the Captain's Leadership."]
+    },
+    {
+      "title": "Champion",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 4,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Middenheim Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Youngblood",
+      "cost": 15,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 2,
+        "S": 4,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 6
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Middenheim Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Warrior",
+      "cost": 25,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Middenheim Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Marksman",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 4,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Middenheim Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Swordsman",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Middenheim Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "equipmentLists": {
+    "Middenheim Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Club (3 gc)",
+        "Axe (5 gc)",
+        "Sword (10 gc)",
+        "Hammer (3 gc)",
+        "Double-handed weapon (15 gc)"
+      ],
+      "Missile": [
+        "Bow (10 gc)",
+        "Crossbow (25 gc)",
+        "Handgun (35 gc)"
+      ],
+      "Armour": [
+        "Shield (5 gc)",
+        "Buckler (5 gc)",
+        "Helmet (10 gc)",
+        "Light Armour (20 gc)"
+      ]
+    }
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://mordheimer.net/docs/warbands/reikland",
+  "warbandName": "Reiklanders",
+  "race": "Human",
+  "startingGold": 500,
+  "specialRules": [
+    "Marksmen of Reikland: All Heroes in a Reiklander warband start with +1 to their Ballistic Skill.",
+    "Trained Shooters: Reflecting their elite training, Reiklanders often focus on ranged combat superiority.",
+    "May hire any Hired Swords allowed to Human warbands unless restricted otherwise."
+  ],
+  "heroes": [
+    {
+      "title": "Captain",
+      "cost": 60,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 5,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Reiklander Equipment"],
+      "skills": [],
+      "specialRules": ["Leader: Models within 6\" may use the Captain's Leadership."]
+    },
+    {
+      "title": "Champion",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 4,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Reiklander Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Youngblood",
+      "cost": 15,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 6
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Reiklander Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Warrior",
+      "cost": 25,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Reiklander Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Marksman",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 5,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Reiklander Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Swordsman",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Reiklander Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "equipmentLists": {
+    "Reiklander Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Club (3 gc)",
+        "Sword (10 gc)",
+        "Axe (5 gc)",
+        "Spear (10 gc)",
+        "Double-handed weapon (15 gc)"
+      ],
+      "Missile": [
+        "Bow (10 gc)",
+        "Crossbow (25 gc)",
+        "Handgun (35 gc)"
+      ],
+      "Armour": [
+        "Shield (5 gc)",
+        "Buckler (5 gc)",
+        "Helmet (10 gc)",
+        "Light armour (20 gc)"
+      ]
+    }
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://broheim.net/downloads/warbands/official/Orc%20Mob.pdf",
+  "warbandName": "Orc Mob",
+  "race": "Orcs & Goblins",
+  "startingGold": 500,
+  "specialRules": [
+    "Animosity: Orcs and Goblins are prone to infighting. At the start of each turn, each model (except Trolls and Shamans) must take an Animosity test.",
+    "Brute Strength: Orcs are physically powerful, making them formidable in hand-to-hand combat.",
+    "Trolls: If a Troll is included in the warband, it must always be accompanied by at least one Orc Hero (otherwise it is considered to have wandered off)."
+  ],
+  "heroes": [
+    {
+      "title": "Orc Boss",
+      "cost": 60,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 4,
+        "T": 4,
+        "W": 1,
+        "I": 2,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Orc Equipment"],
+      "skills": [],
+      "specialRules": ["Leader"]
+    },
+    {
+      "title": "Big 'Un",
+      "cost": 40,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 4,
+        "T": 4,
+        "W": 1,
+        "I": 2,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Orc Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Orc Shaman",
+      "cost": 40,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 4,
+        "W": 1,
+        "I": 2,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–1",
+      "equipment": ["Orc Equipment"],
+      "skills": [],
+      "specialRules": ["Wizard"]
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Orc Boyz",
+      "cost": 30,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 4,
+        "W": 1,
+        "I": 2,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Orc Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Goblin",
+      "cost": 15,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 5
+      },
+      "maxAllowed": null,
+      "equipment": ["Goblin Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Troll",
+      "cost": 200,
+      "stats": {
+        "M": 6,
+        "WS": 3,
+        "BS": 1,
+        "S": 5,
+        "T": 4,
+        "W": 3,
+        "I": 1,
+        "A": 3,
+        "Ld": 4
+      },
+      "maxAllowed": "0–1",
+      "equipment": [],
+      "skills": [],
+      "specialRules": [
+        "Fear",
+        "Stupidity",
+        "Regeneration",
+        "Causes Terror"
+      ]
+    }
+  ],
+  "equipmentLists": {
+    "Orc Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Club (3 gc)",
+        "Axe (5 gc)",
+        "Sword (10 gc)",
+        "Spear (10 gc)",
+        "Double-handed weapon (15 gc)",
+        "Choppa (special rules)"
+      ],
+      "Missile": [
+        "Bow (10 gc)",
+        "Short Bow (5 gc)"
+      ],
+      "Armour": [
+        "Shield (5 gc)",
+        "Helmet (10 gc)",
+        "Light Armour (20 gc)"
+      ]
+    },
+    "Goblin Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Club (3 gc)",
+        "Axe (5 gc)",
+        "Sword (10 gc)"
+      ],
+      "Missile": [
+        "Short Bow (5 gc)"
+      ],
+      "Armour": [
+        "Shield (5 gc)"
+      ]
+    }
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://broheim.net/downloads/warbands/official/Ostlanders.pdf",
+  "warbandName": "Ostlanders",
+  "race": "Human",
+  "startingGold": 500,
+  "specialRules": [
+    "Men of the North: Ostlanders are used to harsh terrain and weather. They may ignore movement penalties for difficult terrain in the first turn of the game.",
+    "Beast Hunters: If facing animal-type enemies (like Dire Wolves, Warhounds, Giant Rats), all Ostlanders gain +1 to hit in close combat against them.",
+    "Witch Hunter Allies: Ostlanders may hire Witch Hunter Hired Swords even if otherwise restricted."
+  ],
+  "heroes": [
+    {
+      "title": "Chief",
+      "cost": 60,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 4,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Ostlander Equipment"],
+      "skills": [],
+      "specialRules": ["Leader"]
+    },
+    {
+      "title": "Bear Tamer",
+      "cost": 40,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–1",
+      "equipment": ["Ostlander Equipment"],
+      "skills": [],
+      "specialRules": ["Can hire Bear as a Henchman"]
+    },
+    {
+      "title": "Hunter",
+      "cost": 30,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 4,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Ostlander Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Ostland Youths",
+      "cost": 15,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 2,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 6
+      },
+      "maxAllowed": null,
+      "equipment": ["Ostlander Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Mountain Men",
+      "cost": 30,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Ostlander Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "equipmentLists": {
+    "Ostlander Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Club (3 gc)",
+        "Axe (5 gc)",
+        "Spear (10 gc)",
+        "Double-handed weapon (15 gc)"
+      ],
+      "Missile": [
+        "Short Bow (5 gc)",
+        "Bow (10 gc)"
+      ],
+      "Armour": [
+        "Shield (5 gc)",
+        "Helmet (10 gc)",
+        "Light Armour (20 gc)"
+      ]
+    }
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://mordheimer.net/docs/warbands/sisters-of-sigmar",
+  "warbandName": "Sisters of Sigmar",
+  "race": "Human",
+  "startingGold": 500,
+  "specialRules": [
+    "Prayers of Sigmar: The Matriarch and Sister Superiors can use the Prayers of Sigmar, functioning similarly to magic spells.",
+    "Fanaticism: Members of the warband have unwavering faith, granting them resistance to fear and other psychological effects.",
+    "Blessed Sight: The Augur can re-roll failed characteristic tests and to-hit rolls in close combat or shooting."
+  ],
+  "heroes": [
+    {
+      "title": "Sigmarite Matriarch",
+      "cost": 70,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 4,
+        "S": 3,
+        "T": 3,
+        "W": 2,
+        "I": 4,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Sisters of Sigmar Equipment"],
+      "skills": [],
+      "specialRules": ["Leader", "Prayers of Sigmar"]
+    },
+    {
+      "title": "Sister Superior",
+      "cost": 35,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–3",
+      "equipment": ["Sisters of Sigmar Equipment"],
+      "skills": [],
+      "specialRules": ["Prayers of Sigmar"]
+    },
+    {
+      "title": "Augur",
+      "cost": 25,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 2,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–1",
+      "equipment": ["Sisters of Sigmar Equipment"],
+      "skills": [],
+      "specialRules": ["Blessed Sight"]
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Sister",
+      "cost": 25,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Sisters of Sigmar Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Novice",
+      "cost": 15,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 2,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 6
+      },
+      "maxAllowed": "0–10",
+      "equipment": ["Sisters of Sigmar Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "equipmentLists": {
+    "Sisters of Sigmar Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Mace (3 gc)",
+        "Hammer (3 gc)",
+        "Sigmarite Warhammer (15 gc)",
+        "Flail (15 gc)",
+        "Steel Whip (10 gc)",
+        "Double-handed weapon (15 gc)"
+      ],
+      "Missile": [
+        "Sling (2 gc)"
+      ],
+      "Armour": [
+        "Shield (5 gc)",
+        "Buckler (5 gc)",
+        "Helmet (10 gc)",
+        "Light Armour (20 gc)",
+        "Heavy Armour (50 gc)"
+      ],
+      "Miscellaneous": [
+        "Holy Tome (120 gc)",
+        "Blessed Water (10 gc)",
+        "Holy Relic (15 gc)"
+      ]
+    }
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://mordheimer.net/docs/warbands/skaven-eshin",
+  "warbandName": "Skaven",
+  "race": "Skaven",
+  "startingGold": 500,
+  "specialRules": [
+    "Speed: All Skaven models have +1 Movement, making them exceptionally fast.",
+    "Numbers: Skaven warbands may include up to 20 models, reflecting their swarm nature.",
+    "Skaven Technology: Access to unique weapons and equipment like Warplock Pistols and Poison Wind Globes."
+  ],
+  "heroes": [
+    {
+      "title": "Assassin Adept",
+      "cost": 60,
+      "stats": {
+        "M": 6,
+        "WS": 4,
+        "BS": 4,
+        "S": 4,
+        "T": 3,
+        "W": 1,
+        "I": 5,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "1",
+      "equipment": ["Skaven Equipment"],
+      "skills": [],
+      "specialRules": ["Leader"]
+    },
+    {
+      "title": "Eshin Sorcerer",
+      "cost": 45,
+      "stats": {
+        "M": 6,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 6
+      },
+      "maxAllowed": "0–1",
+      "equipment": ["Skaven Equipment"],
+      "skills": [],
+      "specialRules": ["Wizard"]
+    },
+    {
+      "title": "Black Skaven",
+      "cost": 40,
+      "stats": {
+        "M": 6,
+        "WS": 4,
+        "BS": 3,
+        "S": 4,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 6
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Skaven Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Night Runner",
+      "cost": 20,
+      "stats": {
+        "M": 6,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 5
+      },
+      "maxAllowed": "0–2",
+      "equipment": ["Skaven Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Verminkin",
+      "cost": 20,
+      "stats": {
+        "M": 6,
+        "WS": 2,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 5
+      },
+      "maxAllowed": null,
+      "equipment": ["Skaven Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Giant Rat",
+      "cost": 15,
+      "stats": {
+        "M": 6,
+        "WS": 3,
+        "BS": 0,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 4
+      },
+      "maxAllowed": null,
+      "equipment": [],
+      "skills": [],
+      "specialRules": ["Animal", "Cannot gain experience"]
+    },
+    {
+      "title": "Rat Ogre",
+      "cost": 210,
+      "stats": {
+        "M": 6,
+        "WS": 3,
+        "BS": 0,
+        "S": 5,
+        "T": 4,
+        "W": 3,
+        "I": 4,
+        "A": 3,
+        "Ld": 4
+      },
+      "maxAllowed": "0–1",
+      "equipment": [],
+      "skills": [],
+      "specialRules": ["Fear", "Stupidity", "Large Target", "Cannot gain experience"]
+    }
+  ],
+  "equipmentLists": {
+    "Skaven Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Sword (10 gc)",
+        "Flail (15 gc)",
+        "Spear (10 gc)",
+        "Halberd (10 gc)",
+        "Weeping Blades (50 gc)",
+        "Fighting Claws (35 gc)"
+      ],
+      "Missile": [
+        "Sling (2 gc)",
+        "Throwing Stars (15 gc)",
+        "Blowpipe (25 gc)",
+        "Warplock Pistol (35 gc)",
+        "Brace of Warplock Pistols (70 gc)"
+      ],
+      "Armour": [
+        "Light Armour (20 gc)",
+        "Buckler (5 gc)",
+        "Helmet (10 gc)"
+      ]
+    }
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://mordheimer.net/docs/warbands/undead",
+  "warbandName": "Undead",
+  "race": "Undead",
+  "startingGold": 500,
+  "specialRules": [
+    "Undead: All Undead models are immune to psychology, poison, and cannot be stunned (they are knocked down instead).",
+    "Vampire Dependency: If the Vampire leader is taken Out of Action, the warband must immediately take a Rout test.",
+    "Reanimation: Zombies and Dire Wolves never gain experience but are inexpensive and numerous.",
+    "No Leadership Sharing: Undead may not use the Leadership of other models unless specifically stated."
+  ],
+  "heroes": [
+    {
+      "title": "Vampire",
+      "cost": 110,
+      "stats": {
+        "M": 6,
+        "WS": 5,
+        "BS": 4,
+        "S": 4,
+        "T": 4,
+        "W": 2,
+        "I": 5,
+        "A": 2,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Undead Equipment"],
+      "skills": [],
+      "specialRules": ["Leader", "Causes Fear", "Immune to Psychology", "Cannot use hired swords except Dregs"]
+    },
+    {
+      "title": "Necromancer",
+      "cost": 50,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 2,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "0–1",
+      "equipment": ["Undead Equipment"],
+      "skills": [],
+      "specialRules": ["Wizard", "Uses Necromantic Magic"]
+    },
+    {
+      "title": "Dregs",
+      "cost": 20,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 2,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 6
+      },
+      "maxAllowed": "0–3",
+      "equipment": ["Undead Equipment"],
+      "skills": [],
+      "specialRules": []
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Zombies",
+      "cost": 15,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 0,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 1,
+        "A": 1,
+        "Ld": 5
+      },
+      "maxAllowed": null,
+      "equipment": [],
+      "skills": [],
+      "specialRules": ["Immune to Psychology", "Do not gain experience", "Always strike last regardless of Initiative"]
+    },
+    {
+      "title": "Ghouls",
+      "cost": 40,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 0,
+        "S": 4,
+        "T": 4,
+        "W": 1,
+        "I": 3,
+        "A": 2,
+        "Ld": 5
+      },
+      "maxAllowed": null,
+      "equipment": [],
+      "skills": [],
+      "specialRules": ["Cannot use equipment", "Cause Fear", "Cannot gain weapons or armor"]
+    },
+    {
+      "title": "Dire Wolves",
+      "cost": 50,
+      "stats": {
+        "M": 9,
+        "WS": 4,
+        "BS": 0,
+        "S": 4,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 4
+      },
+      "maxAllowed": "0–5",
+      "equipment": [],
+      "skills": [],
+      "specialRules": ["Animal", "Immune to Psychology", "Cause Fear", "Do not gain experience"]
+    }
+  ],
+  "equipmentLists": {
+    "Undead Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Club (3 gc)",
+        "Axe (5 gc)",
+        "Sword (10 gc)",
+        "Spear (10 gc)",
+        "Halberd (10 gc)",
+        "Double-handed weapon (15 gc)"
+      ],
+      "Missile": [
+        "Bow (10 gc)",
+        "Crossbow (25 gc)"
+      ],
+      "Armour": [
+        "Shield (5 gc)",
+        "Helmet (10 gc)",
+        "Light Armour (20 gc)"
+      ]
+    }
+  },
+  "parsingNotes": []
+},
+{
+  "url": "https://broheim.net/downloads/warbands/official/Witch%20Hunters.pdf",
+  "warbandName": "Witch Hunters",
+  "race": "Human",
+  "startingGold": 500,
+  "specialRules": [
+    "Burn the Witch!: All Witch Hunters hate all models who can cast spells.",
+    "Leader: The Witch Hunter Captain is the warband's leader. Any warrior within 6\" may use his Leadership value when taking Leadership tests.",
+    "Prayers of Sigmar: The Warrior-Priest may use the Prayers of Sigmar as detailed in the Magic section.",
+    "Fanatical: Flagellants automatically pass all Leadership-based tests they are required to take. They may never become the warband leader.",
+    "Animals: Warhounds are animals and do not gain experience."
+  ],
+  "heroes": [
+    {
+      "title": "Witch Hunter Captain",
+      "cost": 60,
+      "stats": {
+        "M": 4,
+        "WS": 4,
+        "BS": 4,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "1",
+      "equipment": ["Witch Hunter Equipment"],
+      "skills": [],
+      "specialRules": ["Leader", "Burn the Witch!"]
+    },
+    {
+      "title": "Witch Hunter",
+      "cost": 25,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": "0–3",
+      "equipment": ["Witch Hunter Equipment"],
+      "skills": [],
+      "specialRules": ["Burn the Witch!"]
+    },
+    {
+      "title": "Warrior-Priest",
+      "cost": 40,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 8
+      },
+      "maxAllowed": "0–1",
+      "equipment": ["Witch Hunter Equipment"],
+      "skills": [],
+      "specialRules": ["Prayers of Sigmar"]
+    }
+  ],
+  "henchmen": [
+    {
+      "title": "Zealot",
+      "cost": 20,
+      "stats": {
+        "M": 4,
+        "WS": 2,
+        "BS": 2,
+        "S": 3,
+        "T": 3,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 7
+      },
+      "maxAllowed": null,
+      "equipment": ["Zealot Equipment"],
+      "skills": [],
+      "specialRules": []
+    },
+    {
+      "title": "Flagellant",
+      "cost": 40,
+      "stats": {
+        "M": 4,
+        "WS": 3,
+        "BS": 3,
+        "S": 4,
+        "T": 4,
+        "W": 1,
+        "I": 3,
+        "A": 1,
+        "Ld": 10
+      },
+      "maxAllowed": "0–5",
+      "equipment": ["Flagellant Equipment"],
+      "skills": [],
+      "specialRules": ["Fanatical"]
+    },
+    {
+      "title": "Warhound",
+      "cost": 15,
+      "stats": {
+        "M": 6,
+        "WS": 4,
+        "BS": 0,
+        "S": 4,
+        "T": 3,
+        "W": 1,
+        "I": 4,
+        "A": 1,
+        "Ld": 5
+      },
+      "maxAllowed": "0–5",
+      "equipment": [],
+      "skills": [],
+      "specialRules": ["Animals"]
+    }
+  ],
+  "equipmentLists": {
+    "Witch Hunter Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Mace (3 gc)",
+        "Hammer (3 gc)",
+        "Axe (5 gc)",
+        "Sword (10 gc)",
+        "Double-handed weapon (15 gc)"
+      ],
+      "Missile": [
+        "Crossbow (25 gc)",
+        "Pistol (15 gc)",
+        "Brace of Pistols (30 gc)",
+        "Crossbow Pistol (35 gc)"
+      ],
+      "Armour": [
+        "Light Armour (20 gc)",
+        "Heavy Armour (50 gc)",
+        "Shield (5 gc)",
+        "Buckler (5 gc)",
+        "Helmet (10 gc)"
+      ]
+    },
+    "Zealot Equipment": {
+      "Hand-to-hand Combat": [
+        "Dagger (1st free/2 gc)",
+        "Mace (3 gc)",
+        "Hammer (3 gc)",
+        "Axe (5 gc)",
+        "Sword (10 gc)",
+        "Double-handed weapon (15 gc)",
+        "Spear (10 gc)"
+      ],
+      "Missile": [
+        "Bow (10 gc)",
+        "Short Bow (5 gc)"
+      ],
+      "Armour": [
+        "Light Armour (20 gc)",
+        "Shield (5 gc)",
+        "Helmet (10 gc)"
+      ]
+    },
+    "Flagellant Equipment": {
+      "Hand-to-hand Combat": [
+        "Flail (15 gc)",
+        "Morning Star (15 gc)",
+        "Double-handed weapon (15 gc)"
+      ],
+      "Missile": [],
+      "Armour": []
+    }
+  },
+  "parsingNotes": []
+}
+]

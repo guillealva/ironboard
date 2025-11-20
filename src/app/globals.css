@@ -1,0 +1,382 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Schoensperger';
+  src: url('/fonts/Schoensperger-Regular.otf') format('opentype'), /* Adjust filename and format if needed */
+       url('/fonts/Schoensperger-Regular.ttf') format('truetype'); /* Adjust filename and format if needed */
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Bitter';
+  src: url('/fonts/Bitter-Regular.ttf') format('truetype'); /* Adjust filename and format if needed */
+  font-weight: 400; /* normal */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Bitter';
+  src: url('/fonts/Bitter-Bold.ttf') format('truetype'); /* Adjust filename and format if needed */
+  font-weight: 700; /* bold */
+  font-style: normal;
+}
+
+/* Add more @font-face rules for other Bitter styles if you have them:
+@font-face {
+  font-family: 'Bitter';
+  src: url('/fonts/Bitter-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Bitter';
+  src: url('/fonts/Bitter-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+}
+*/
+
+@layer base {
+  :root {
+    /* Dark Fantasy Wargame Theme - Enhanced "Mordheim at night" */
+    --background: 30 10% 4%; /* Even darker base */
+    --foreground: 40 10% 80%; 
+
+    --card: 30 8% 7%; /* Darker brown for cards, slightly darker */
+    --card-foreground: 40 10% 80%; 
+
+    --popover: 30 8% 7%; /* Darker brown for popovers */
+    --popover-foreground: 40 10% 80%;
+
+    /* Primary: More Burnished/Ancient Gold */
+    --primary: 40 65% 45%; 
+    --primary-foreground: 30 10% 10%; 
+
+    /* Secondary: Muted Brown */
+    --secondary: 30 35% 28%; /* Slightly darker secondary */
+    --secondary-foreground: 40 20% 75%; 
+
+    --muted: 30 10% 18%; /* Darker Muted Brown */
+    --muted-foreground: 40 10% 55%; 
+
+    /* Accent: Slightly desaturated Gold/Ochre */
+    --accent: 35 70% 55%; 
+    --accent-foreground: 20 15% 10%; 
+
+    --destructive: 0 60% 38%; /* Deeper Red */
+    --destructive-foreground: 0 0% 90%; 
+
+    --border: 30 10% 22%; /* Darker brown border */
+    --input: 30 10% 13%; /* Darker input background */
+    --ring: 40 65% 45%; /* Matches new primary for rings */
+
+    --radius: 0.5rem;
+
+    --chart-1: var(--primary);
+    --chart-2: var(--secondary);
+    --chart-3: var(--destructive);
+    --chart-4: 40 10% 60%; 
+    --chart-5: 35 50% 55%; /* Adjusted Ochre */
+    
+    /* Sidebar specific colors - aligned with the dark theme */
+    --sidebar-background: 25 10% 7%; 
+    --sidebar-foreground: 40 10% 75%;
+    --sidebar-primary: var(--primary); 
+    --sidebar-primary-foreground: var(--primary-foreground); 
+    --sidebar-accent: var(--secondary); 
+    --sidebar-accent-foreground: var(--secondary-foreground); 
+    --sidebar-border: 25 10% 18%;
+    --sidebar-ring: var(--ring); 
+
+    /* Parchment theme variables */
+    --parchment-background: 45 30% 88%; 
+    --parchment-foreground: 30 40% 20%; 
+    --parchment-border: 35 30% 70%;
+
+    /* Custom Fonts */
+    --font-title-main: 'Schoensperger', var(--font-medieval-sharp), system-ui, sans-serif;
+    --font-body-main: 'Bitter', "Palatino Linotype", "Book Antiqua", Palatino, serif;
+
+    /* New Accent Colors */
+    --accent-crimson: 0 50% 35%; /* Deep crimson */
+    --highlight-gold-brighter: 40 70% 55%; /* Brighter gold highlight */
+  }
+
+  /* Dark theme definition (can be further customized if needed) */
+  .dark {
+    --background: 30 10% 4%;
+    --foreground: 40 10% 80%;
+    
+    --card: 30 8% 7%;
+    --card-foreground: 40 10% 80%;
+
+    --popover: 30 8% 7%;
+    --popover-foreground: 40 10% 80%;
+
+    --primary: 40 65% 50%; /* Brighter but still burnished Gold for dark */
+    --primary-foreground: 30 10% 15%;
+
+    --secondary: 30 35% 33%; 
+    --secondary-foreground: 40 20% 80%;
+
+    --muted: 30 10% 20%;
+    --muted-foreground: 40 10% 60%;
+
+    --accent: 35 70% 60%; /* Brighter Accent Gold for dark */
+    --accent-foreground: 20 15% 15%;
+
+    --destructive: 0 60% 42%; 
+    --destructive-foreground: 0 0% 92%;
+
+    --border: 30 10% 25%;
+    --input: 30 10% 16%;
+    --ring: 40 65% 50%;
+    
+    --chart-1: var(--primary);
+    --chart-2: var(--secondary);
+    --chart-3: var(--destructive);
+    --chart-4: 40 10% 65%;
+    --chart-5: 35 50% 60%;
+
+    --sidebar-background: 25 10% 8%;
+    --sidebar-foreground: 40 10% 78%;
+    --sidebar-primary: var(--primary);
+    --sidebar-primary-foreground: var(--primary-foreground);
+    --sidebar-accent: var(--secondary);
+    --sidebar-accent-foreground: var(--secondary-foreground);
+    --sidebar-border: 25 10% 20%;
+    --sidebar-ring: var(--ring);
+
+    --parchment-background: 45 30% 20%; 
+    --parchment-foreground: 45 30% 80%; 
+    --parchment-border: 35 30% 30%;
+
+    /* New Accent Colors for Dark Mode (currently same as light) */
+    --accent-crimson: 0 50% 35%;
+    --highlight-gold-brighter: 40 70% 55%;
+  }
+}
+
+/* Accent color as requested */
+:root {
+  --accent: 198 76 15; /* rgb(198 76 15) */
+}
+
+.text-primary, .text-accent-foreground { color: rgb(var(--accent)); }
+.bg-primary, .bg-accent { background-color: rgb(var(--accent)); }
+.border-primary { border-color: rgb(var(--accent)); }
+.ring-primary { --tw-ring-color: rgb(var(--accent)); }
+
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body-main); /* Apply new body font */
+  }
+
+  .body-main-background {
+    background-image: url('/assets/img/backgrounds/my-background.png');
+    background-color: hsl(var(--background)); /* Fallback color */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    transition: background-image 0.5s ease-in-out; /* Smooth transition for background image changes */
+  }
+
+  .header-background {
+    /* background-image: url('https://via.placeholder.com/1200x100/1a1a1a/ffffff?text=Header+Background'); */ /* Placeholder Removed */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  .mobile-menu-background {
+    /* background-image: url('https://via.placeholder.com/300x600/1c1c1c/ffffff?text=Mobile+Menu'); */ /* Placeholder Removed */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  .chronicle-section-bg {
+    /* background-image: url('https://via.placeholder.com/600x400/2a2a2a/ffffff?text=Chronicle+Section'); */ /* Placeholder Removed */
+    /* Additional styles like background-size, position can be added if needed */
+    background: none !important; /* Removes background images from other classes like bg-card */
+    background-color: transparent !important; /* Ensures transparent background color, overriding bg-card */
+  }
+
+  .battle-tale-card-bg {
+    /* background-image: url('https://via.placeholder.com/600x300/2c2c2c/ffffff?text=Battle+Tale+Card'); */ /* Placeholder Removed */
+  }
+
+  .forces-assembled-card-bg {
+    /* background-image: url('https://via.placeholder.com/600x200/2e2e2e/ffffff?text=Forces+Card'); */ /* Placeholder Removed */
+  }
+
+  .combat-simulator-card-bg {
+    /* background-image: url('https://via.placeholder.com/600x500/3a3a3a/ffffff?text=Combat+Sim+Card'); */ /* Placeholder Removed */
+  }
+
+  .featured-warband-card-bg {
+    /* background-image: url('https://via.placeholder.com/800x200/3f3f3f/ffffff?text=Featured+Warband'); */ /* Placeholder Removed */
+  }
+
+  .warbands-page-bg {
+    /* Assuming this might be a more subtle texture or a full-page image */
+    /* background-image: url('https://via.placeholder.com/1920x1080/1a1a1a/606060?text=Warbands+Page+Background'); */ /* Placeholder Removed */
+    /* Ensure it covers the whole page, might need to be on body or a full-height div */
+  }
+
+  .shop-page-bg {
+    /* background-image: url('https://via.placeholder.com/1920x1080/181818/707070?text=Shop+Page+Background'); */ /* Placeholder Removed */
+  }
+
+  .warrior-run-page-bg {
+    /* background-image: url('https://via.placeholder.com/1920x1080/151515/757575?text=Warrior+Run+BG'); */ /* Placeholder Removed */
+  }
+
+  .videogames-page-bg {
+    /* background-image: url('https://via.placeholder.com/1920x1080/161616/7f7f7f?text=Videogames+Page+BG'); */ /* Placeholder Removed */
+  }
+}
+
+@layer components {
+  .parchment {
+    @apply bg-[hsl(var(--parchment-background))] text-[hsl(var(--parchment-foreground))] border border-[hsl(var(--parchment-border))] shadow-lg rounded-md p-4;
+  }
+
+  .glow-on-hover_green {
+    @apply transition-all duration-300 ease-in-out;
+  }
+
+  .glow-on-hover_green:hover,
+  .glow-on-hover_green:focus-visible {
+    /* Using primary color for the glow to match the theme's gold/accent */
+    color: hsl(var(--primary)); 
+    text-shadow: 
+      0 0 6px hsla(var(--primary), 0.7), /* Brighter inner glow */
+      0 0 12px hsla(var(--primary), 0.5), /* Softer outer glow */
+      0 0 18px hsla(var(--primary), 0.3); /* Faintest aura */
+    box-shadow: 
+      0 0 8px 1px hsla(var(--primary), 0.5), /* Outer box glow */
+      0 0 15px 3px hsla(var(--primary), 0.3), /* Wider box glow */
+      inset 0 0 5px 0px hsla(var(--primary), 0.2); /* Subtle inner inset glow */
+  }
+
+  /* Vertical Sidebar Styles (Option B integration) */
+  /* Adapted from mockup style.css and prefixed with vs_ */
+
+  .vs_vertical-sidebar {
+    @apply fixed left-0 top-0 h-screen text-[hsl(var(--card-foreground))] flex flex-col shadow-lg z-50 transition-transform duration-300 ease-in-out;
+    width: 250px; /* Default width for desktop */
+    background-color: hsla(var(--card), 0.85); /* Use --card color with 85% opacity */
+    /* background-image: url('https://via.placeholder.com/250x800/120f0d/ccbda5?text=Sidebar+Texture'); */ /* Placeholder texture Removed */
+  }
+
+  .vs_sidebar-logo {
+    @apply font-title text-2xl font-bold py-5 px-3 mb-5 text-[hsl(var(--primary))] border-b border-[hsl(var(--muted))] flex items-center justify-center;
+  }
+
+  .vs_vertical-sidebar ul {
+    @apply list-none p-0 m-0 flex-grow;
+  }
+
+  .vs_vertical-sidebar li a {
+    @apply flex items-center py-3 px-5 text-[hsl(var(--card-foreground))] no-underline transition-all duration-200 ease-in-out border-l-[3px] border-transparent;
+  }
+
+  .vs_vertical-sidebar li a .vs_link-text {
+    @apply font-title text-lg; /* Increased from 1.2em to text-lg for Tailwind consistency */
+  }
+
+  .vs_icon-placeholder { /* This class is from the mockup, actual icons will be used */
+    @apply w-6 h-6 inline-flex items-center justify-center mr-4 font-bold text-[hsl(var(--primary))];
+  }
+
+  .vs_vertical-sidebar li a:hover {
+    @apply bg-[hsl(var(--muted))] text-[hsl(var(--primary))];
+  }
+
+  .vs_vertical-sidebar li a.vs_active { /* Renamed from .active to .vs_active */
+    @apply bg-[hsl(var(--muted)/0.7)] text-[hsl(var(--primary))] border-l-[3px] border-[hsl(var(--primary))];
+  }
+
+  .vs_sidebar-footer {
+    @apply p-5 border-t border-[hsl(var(--muted))] mt-auto;
+  }
+
+  .vs_sidebar-footer .vs_auth-link,
+  .vs_sidebar-footer .vs_user-info-container .vs_logout-button { /* Adjusted for potential structure */
+    @apply flex items-center py-2 no-underline text-[hsl(var(--card-foreground))] font-title text-base transition-colors duration-200 ease-in-out;
+  }
+
+  .vs_sidebar-footer .vs_auth-link:hover,
+  .vs_sidebar-footer .vs_user-info-container .vs_logout-button:hover {
+    @apply text-[hsl(var(--primary))];
+  }
+
+  .vs_sidebar-footer .vs_user-info-container { /* Container for user name and logout */
+    @apply flex flex-col items-center;
+  }
+
+  .vs_sidebar-footer .vs_user-name {
+    @apply font-title text-base pb-2 text-center;
+  }
+
+  /* Mobile-specific styles for sidebar */
+  @media (max-width: 1023px) { /* Corresponds to Tailwind's 'lg' breakpoint */
+    .vs_vertical-sidebar {
+      transform: translateX(-100%); /* Hidden by default on mobile */
+    }
+    .vs_vertical-sidebar.vs_sidebar-open {
+      transform: translateX(0);
+    }
+    /* Styles for the minimal mobile header */
+    .vs_mobile-header {
+      @apply lg:hidden fixed top-0 left-0 right-0 z-40 flex items-center justify-between px-4 backdrop-blur;
+      /* Removed bg-[hsl(var(--background)/.85)] and supports rule for now, to apply card color with transparency */
+      /* The supports rule might need re-evaluation if backdrop-filter is critical with a specific fallback */
+      background-color: hsla(var(--card), 0.85); /* Use --card color with 85% opacity, similar to sidebar */
+      height: 60px; /* Minimal height */
+    }
+  }
+
+  /* Desktop styles for main content area adjustment */
+  @media (min-width: 1024px) { /* Corresponds to Tailwind's 'lg' breakpoint */
+    .vs_content-pusher {
+      margin-left: 250px; /* Same as sidebar width */
+    }
+    .vs_content-pusher.no-sidebar {
+      margin-left: 0; /* Override when not authenticated */
+    }
+  }
+
+  /* Thematic card border */
+  .card-fantasy-border {
+    border-width: 2px;
+    border-style: solid;
+    border-color: hsl(var(--primary) / 0.6);
+    box-shadow: 0 0 10px hsl(var(--primary) / 0.2), 0 0 2px hsl(var(--primary) / 0.5) inset; /* Added subtle inset shadow */
+    /* Consider adding a very subtle background pattern or texture if images are not covering the entire card */
+    /* background-image: var(--card-background-texture); */ /* Example for a texture variable */
+  }
+}
+
+/* Added new class here */
+.semi-transparent-bg {
+  background-color: rgba(0, 0, 0, 0.5); /* Black with 50% opacity */
+  padding: 1rem; /* Add some padding */
+  border-radius: 0.5rem; /* Optional: if you want rounded corners for this background area */
+}
+
+/* 15-column grid utility for horizontal progress bars */
+.grid-15 {
+  display: grid;
+  grid-template-columns: repeat(15, minmax(0, 1fr));
+}

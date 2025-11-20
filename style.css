@@ -1,0 +1,142 @@
+/* Define HSL variables from globals.css for consistency */
+:root {
+    --card-h: 30;
+    --card-s: 8%;
+    --card-l: 7%;
+
+    --card-foreground-h: 40;
+    --card-foreground-s: 10%;
+    --card-foreground-l: 80%;
+
+    --primary-h: 40;
+    --primary-s: 65%;
+    --primary-l: 45%;
+
+    --muted-h: 30;
+    --muted-s: 10%;
+    --muted-l: 18%;
+
+    /* Fallback font, assuming Schoensperger is loaded by the app */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif; /* Basic fallback for overall page */
+    background-color: hsl(var(--card-h), var(--card-s), calc(var(--card-l) + 10%)); /* Slightly lighter than sidebar for contrast */
+    color: hsl(var(--card-foreground-h), var(--card-foreground-s), var(--card-foreground-l));
+}
+
+.vertical-sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    width: 250px;
+    background: hsl(var(--card-h), var(--card-s), var(--card-l)) /* url('placeholder-texture.png') */;
+    color: hsl(var(--card-foreground-h), var(--card-foreground-s), var(--card-foreground-l));
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.sidebar-logo {
+    font-family: 'Schoensperger', serif; /* Specific font for title */
+    font-size: 1.8em;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px 10px;
+    margin-bottom: 20px;
+    color: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+    border-bottom: 1px solid hsl(var(--muted-h), var(--muted-s), var(--muted-l));
+}
+
+.vertical-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-grow: 1; /* Allows footer to be pushed down */
+}
+
+.vertical-sidebar li a {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: hsl(var(--card-foreground-h), var(--card-foreground-s), var(--card-foreground-l));
+    transition: background-color 0.2s ease, color 0.2s ease, border-left 0.2s ease;
+    border-left: 3px solid transparent; /* For active state indicator */
+}
+
+.vertical-sidebar li a .link-text {
+    font-family: 'Schoensperger', serif; /* Specific font for links */
+    font-size: 1.2em;
+}
+
+.vertical-sidebar li a:hover {
+    background-color: hsl(var(--muted-h), var(--muted-s), var(--muted-l));
+    color: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+}
+
+.vertical-sidebar li a.active {
+    background-color: hsl(var(--muted-h), var(--muted-s), calc(var(--muted-l) + 5%)); /* Slightly lighter muted */
+    color: hsl(var(--primary-h), var(--primary-s), calc(var(--primary-l) + 10%)); /* Brighter primary */
+    border-left: 3px solid hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+}
+
+.icon-placeholder {
+    width: 24px; /* Consistent width */
+    height: 24px; /* Consistent height */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-style: normal; /* Remove italic if any */
+    font-weight: bold;
+    color: hsl(var(--primary-h), var(--primary-s), var(--primary-l)); /* Icon color */
+}
+
+.sidebar-footer {
+    padding: 20px;
+    border-top: 1px solid hsl(var(--muted-h), var(--muted-s), var(--muted-l));
+    margin-top: auto; /* Pushes to the bottom */
+}
+
+.sidebar-footer .auth-link,
+.sidebar-footer .logout-button {
+    display: flex;
+    align-items: center;
+    padding: 10px 0; /* Less padding than main nav items */
+    text-decoration: none;
+    color: hsl(var(--card-foreground-h), var(--card-foreground-s), var(--card-foreground-l));
+    font-family: 'Schoensperger', serif;
+    font-size: 1.1em;
+    transition: color 0.2s ease;
+}
+
+.sidebar-footer .auth-link:hover,
+.sidebar-footer .logout-button:hover {
+    color: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+}
+
+.sidebar-footer .user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-footer .user-name {
+    font-family: 'Schoensperger', serif;
+    font-size: 1.1em;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+/* Placeholder for main content area to demonstrate fixed sidebar */
+.content-placeholder {
+    margin-left: 270px; /* Should be slightly more than sidebar width */
+    padding: 20px;
+}
+h1 {
+    font-family: 'Schoensperger', serif;
+}
